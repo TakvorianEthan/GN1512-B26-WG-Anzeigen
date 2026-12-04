@@ -317,3 +317,9 @@ button{
     strong{font-size:18px}.details{grid-template-columns:1fr}.thumb 
     span{display:none}.icons{grid-template-columns:repeat(3,1fr)}.tag{font-size:10px}
 }
+
+.video video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
