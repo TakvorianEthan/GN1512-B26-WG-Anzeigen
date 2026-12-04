@@ -198,7 +198,8 @@ span:first-child{
     }.sidebar{
         position:sticky;
         top:18px;
-        align-self:start
+        align-self:start;
+        min-width:0
     }.price{
         font-size:33px;
         font-weight:800;
@@ -318,8 +319,16 @@ button{
     span{display:none}.icons{grid-template-columns:repeat(3,1fr)}.tag{font-size:10px}
 }
 
+.video {
+    width:100%;
+    max-width:258px;
+    min-width:0
+}
+
 .video video {
     display: block;
     width: 100%;
+    max-width:100%;
+    min-width:0;
     height: auto;
 }
